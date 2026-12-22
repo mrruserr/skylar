@@ -1,0 +1,47 @@
+name: Сообщить о баге
+description: Нашли ошибку или вылет в Skylar? Опишите проблему и приложите лог.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за помощь в улучшении **Skylar**! Перед отправкой убедитесь, что используете последнюю версию из [Releases](https://github.com/mrruserr/skylar/releases/latest).
+  - type: input
+    id: version
+    attributes:
+      label: Версия Skylar
+      placeholder: "например, 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Версия Windows
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+    validations:
+      required: true
+  - type: dropdown
+    id: models
+    attributes:
+      label: Выбранные модели (STT / TTS)
+      options:
+        - Small + Silero v5.6 ONNX
+        - Base + Silero v5.6 ONNX
+        - Large v3 Turbo + Silero v5.6 ONNX
+        - Другое / Windows SAPI
+  - type: textarea
+    id: description
+    attributes:
+      label: Что пошло не так?
+      description: Опишите, что вы делали и что произошло.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Лог из %APPDATA%\Skylar\logs\ (по возможности)
+      description: "Откройте последний файл skylar_YYYY-MM-DD.log и вставьте последние 30–50 строк (убедитесь, что внутри нет вашего API-ключа)."
+      render: text

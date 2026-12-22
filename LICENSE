@@ -1,0 +1,36 @@
+Skylar End-User License Agreement (EULA)
+Copyright (c) 2026 Skylar. All rights reserved.
+
+1. GRANT OF LICENSE
+Skylar ("Software") is proprietary software. The author grants you a personal,
+non-exclusive, non-transferable, revocable license to download, install, and
+use the compiled binary distribution of the Software on Windows devices for
+personal, non-commercial use.
+
+2. RESTRICTIONS
+You may NOT:
+- Reverse engineer, decompile, disassemble, or attempt to extract the source
+  code of the Software, except to the extent expressly permitted by applicable law.
+- Redistribute, sell, rent, lease, sublicense, or re-host modified builds of the
+  Software without prior written permission from the author.
+- Remove or alter any copyright, trademark, or third-party license notices.
+
+3. THIRD-PARTY OPEN-SOURCE SOFTWARE & MODELS
+The Software bundles or downloads third-party open-source libraries and machine
+learning models (including whisper.cpp, OpenAI Whisper models, ONNX Runtime,
+Silero v5.6 Russian TTS models under CC-BY-NC-SA-4.0, and others). Their
+respective licenses apply to those components and are listed in
+THIRD_PARTY_NOTICES.txt.
+
+4. PRIVACY & API KEYS
+You are responsible for providing your own third-party API keys (such as Google
+Gemini API) and complying with their respective terms of service. All personal
+data, conversation history, notes, reminders, and memory.json remain local on
+your device.
+
+5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+USE OF THE SOFTWARE.

@@ -1,0 +1,17 @@
+name: Предложить идею
+description: Предложите новую функцию, инструмент или улучшение для Skylar.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: В чём идея?
+      description: Опишите, какую задачу должна решать новая функция.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Как вы видите это в использовании?
+      placeholder: "Например: «Хочу говорить Скайлер: поставь музыку на паузу»"
