@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/Logo.png" alt="Skylar" width="96" height="96" />
   <h1>Skylar</h1>
-  <p><strong>Нативный голосовой ИИ-ассистент для Windows, который говорит по делу.</strong></p>
+  <p><strong>Голосовой ИИ-ассистент для Windows.</strong></p>
 
   <p>
     <a href="https://github.com/mrruserr/skylar/releases/latest">
