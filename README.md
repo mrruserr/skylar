@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://github.com/mrruserr/skylar/releases/latest">
-      <img src="https://img.shields.io/badge/version-1.0.0-f2d04e?style=for-the-badge" alt="Version 1.0.0" />
+      <img src="https://img.shields.io/badge/version-1.2.0-f2d04e?style=for-the-badge" alt="Version 1.2.0" />
     </a>
     <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(x64)-222019?style=for-the-badge" alt="Windows 10/11 x64" />
     <img src="https://img.shields.io/badge/runtime-Native%20C%2B%2B20-222019?style=for-the-badge" alt="Native C++20" />
@@ -14,7 +14,7 @@
 
   <p>
     <a href="https://skylar.mruser.us">Сайт</a> •
-    <a href="https://github.com/mrruserr/skylar/releases/latest">Скачать v1.0.0</a> •
+    <a href="https://github.com/mrruserr/skylar/releases/latest">Скачать v1.2.0</a> •
     <a href="#модели">Выбор моделей</a> •
     <a href="#безопасность-и-smartscreen">Безопасность и SHA-256</a> •
     <a href="https://github.com/mrruserr/skylar/issues/new/choose">Сообщить о баге</a>
@@ -39,7 +39,7 @@
 
 ## Установка
 
-1. Перейдите в **[Releases](https://github.com/mrruserr/skylar/releases/latest)** (или на [официальный сайт](https://skylar.mruser.us)) и скачайте **`SkylarSetup-1.0.0.exe`** (~1.5 МБ).
+1. Перейдите в **[Releases](https://github.com/mrruserr/skylar/releases/latest)** (или на [официальный сайт](https://skylar.mruser.us)) и скачайте **`SkylarSetup-1.2.0.exe`**.
 2. Запустите установщик и выберите подходящие под ваш ПК модели распознавания (STT) и озвучки (TTS). Установщик сам проверит наличие WebView2 и Visual C++ Runtime и доставит их с серверов Microsoft при необходимости.
 3. При первом запуске откроется окно приветствия — вставьте бесплатный ключ **Google Gemini API** (кнопка с прямой ссылкой на Google AI Studio внутри).
 
@@ -84,7 +84,7 @@
 1. Нажмите **«Подробнее» → «Выполнить в любом случае»**.
 2. При желании проверьте контрольную сумму установщика в PowerShell и сравните с файлом `SHA256SUMS.txt` из релиза:
    ```powershell
-   Get-FileHash .\SkylarSetup-1.0.0.exe -Algorithm SHA256
+   Get-FileHash .\SkylarSetup-1.2.0.exe -Algorithm SHA256
    ```
 
 ---
